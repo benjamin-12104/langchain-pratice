@@ -2,3 +2,4 @@ dotenv
 langchain-groq
 python-dotenv
 groq
+pydantic    
